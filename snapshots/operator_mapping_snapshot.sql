@@ -1,8 +1,8 @@
 {% snapshot operator_mapping_snapshot %}
   {{
     config(
-      target_schema='snapshots',
-      target_database='Silver',
+      target_schema='bronze',
+      target_database='TELECOM_DB',
       unique_key='customer_id',
       strategy='timestamp',
       updated_at='change_date'
