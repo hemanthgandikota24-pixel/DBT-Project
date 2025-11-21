@@ -1,0 +1,12 @@
+seeds:
+  - name: dim_operator
+    config:
+      # operator_id stored as VARCHAR to avoid dbt seed integer casting issues
+      # where numeric IDs may lose or gain leading zeros.
+      column_types:
+        operator_id: varchar 
+        
+      delimiter: ","
+      encoding: "utf-8"
+      header: true
+      full_refresh: true

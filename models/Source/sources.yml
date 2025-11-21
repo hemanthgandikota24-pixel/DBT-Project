@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: source
+    database: TELECOM_DB
+    schema: raw_zone
+    tables:
+      - name: dim_region
+      - name: dim_plan
+      - name: fact_broadband_usage
+      - name: fact_operator_mapping_audit

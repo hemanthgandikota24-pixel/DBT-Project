@@ -1,0 +1,7 @@
+operator_id,operator_name,region,effective_from,effective_to
+101,Airtel Fiber,South,2023-01-01,
+102,Jio Fiber,South,2023-01-01,
+103,ACT,South,2023-01-01,
+104,Hathway,South,2023-01-01,
+105,BSNL,South,2023-01-01,
+9999,Unknown,Unknown,2023-01-01,
